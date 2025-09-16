@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Surprise</title>
+	</head>
+	<body>
+		<h2>Surprise</h2>
+		<button id="showButton">Click me!</button>
+		<img id="surpriseImage" src="{{ url_for('static', filename='surprise.jpg') }}" style="display: none;">
+	</body>
+	<script>
+		document.addEventListener('DOMContentLoaded', function() {
+			const button = document.getElementById('showButton');
+			const image = document.getElementById('surpriseImage');
+			button.addEventListener('click', function() {
+				image.style.display = 'block';
+			});
+		});
+	</script>
+</html>
